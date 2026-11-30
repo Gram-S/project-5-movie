@@ -16,12 +16,6 @@ export default {
 	   {name: "Airplane", path: "/airplane"},
 	   {name: "Speakers", path: "/speakers"},
      ]
-   },
-   {
-     name: "Main Project",
-     pages: [
-       {name: "Cabbage", path: "/cabbage"},
-     ]
    }
  ],
 
